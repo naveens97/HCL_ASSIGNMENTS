@@ -1,0 +1,5 @@
+Question 18 – Conflict in the Middle of a Rebase
+
+git add pricing.c
+git rebase --continue
+git rebase --abort

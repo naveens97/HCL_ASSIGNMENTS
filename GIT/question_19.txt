@@ -1,0 +1,6 @@
+Question 19 – Merge or Rebase on a Shared Branch?
+
+git switch feature/api
+git fetch origin
+git merge origin/main -m "Merge main into feature/api"
+git push origin feature/api

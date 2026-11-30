@@ -1,0 +1,16 @@
+Question 20 – Release Week: Feature Branch to Production
+
+git switch -c feature/invoice
+git add invoice.c
+git commit -m "Add invoice generation"
+git fetch origin
+git merge origin/main
+git add invoice.c
+git commit -m "Merge origin/main into feature/invoice and resolve conflict in invoice.c"
+git push -u origin feature/invoice
+git switch main
+git pull origin main
+git merge --no-ff -m "Merge feature/invoice into main" feature/invoice
+git push origin main
+git branch -d feature/invoice
+git push origin --delete feature/invoice

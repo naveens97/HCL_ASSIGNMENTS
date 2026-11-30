@@ -1,0 +1,6 @@
+Question 15 – Resolving a Merge Conflict in the Website Title
+
+git merge feature/footer
+git status
+git add index.html
+git commit -m "Merge branch 'feature/footer' and update title to TechSoft Student Portal"
